@@ -1,8 +1,8 @@
-<h1 align="center">🌸 CODE SAKURA</h1>
+<h1 align="center">SAKURA</h1>
 <p align="center">
   <strong>A tree that grows out of code.</strong>
 </p>
----
+
 
 ✨ About the Project
 
