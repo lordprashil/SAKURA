@@ -4,15 +4,14 @@
 </p>
 
 
-✨ About the Project
-
-SAKURA is an interactive 3D experience inspired by the peaceful beauty of Japanese spring.
+<h2>About the Project</h2>
+Project SAKURA is an interactive 3D experience inspired by the peaceful beauty of Japanese spring.
 
 Watch a Sakura tree grow from its early structure into a fully blossomed masterpiece, surrounded by a tranquil Japanese-inspired landscape.
 
 From drifting petals to flowing blue water, swaying grass and distant snow-covered mountains, every element contributes to a calm, atmospheric experience.
 
-Built with Three.js, CODE SAKURA brings nature and programming together in a single browser-based experience.
+Built with Three.js, Project SAKURA brings nature and programming together in a single browser-based experience.
 
 🏯 Features
 
@@ -63,9 +62,9 @@ That's it.
 
 📁 Project Structure
 
-CODE-SAKURA/
+SAKURA/
 │
-├── index.html
+├── sakura.html
 └── README.md
 
 The experience is contained in a single HTML file, with its JavaScript and CSS included directly.
@@ -82,7 +81,7 @@ It can also be art.
 ---
 
 <p align="center">
-  <strong>CODE SAKURA</strong><br>
+  <strong>Project SAKURA</strong><br>
   Crafted with code. Inspired by Japan.<br><br>
   **— LORD P**
 </p>
