@@ -1,10 +1,8 @@
-# 🌸 SAKURA
-
-A tree that grows out of code.
-
+<h1 align="center">🌸 CODE SAKURA</h1>
 <p align="center">
-  <strong>A little piece of Japan, brought to life with code.</strong>
-</p>---
+  <strong>A tree that grows out of code.</strong>
+</p>
+---
 
 ✨ About the Project
 
